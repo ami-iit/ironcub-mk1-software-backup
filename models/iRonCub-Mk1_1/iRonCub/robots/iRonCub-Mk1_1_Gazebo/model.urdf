@@ -1719,6 +1719,16 @@
   <gazebo reference="neck_yaw">
    <implicitSpringDamper>1</implicitSpringDamper>
 </gazebo>
+  <gazebo>
+  <plugin name="robotinterface" filename="libgazebo_yarp_robotinterface.so">
+    <yarpRobotInterfaceConfigurationFile>model://iCub/conf/iRonCub.xml</yarpRobotInterfaceConfigurationFile>
+  </plugin>
+</gazebo>
+  <gazebo>
+  <plugin name="gzyarp::RobotInterface" filename="gz-sim-yarp-robotinterface-system">
+    <yarpRobotInterfaceConfigurationFile>model://iCub/conf/iRonCub.xml</yarpRobotInterfaceConfigurationFile>
+  </plugin>
+</gazebo>
   <gazebo reference="l_leg_ft_sensor">
     <sensor name="l_leg_ft_sensor" type="force_torque">
       <always_on>1</always_on>
